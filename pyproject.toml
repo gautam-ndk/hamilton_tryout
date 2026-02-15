@@ -1,0 +1,18 @@
+[project]
+name = "hamilton-tryout"
+version = "0.1.0"
+description = "Minimal Hamilton DAG demo (marketing spend dataflow)"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "sf-hamilton>=1.0",
+    "pandas>=1.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=7.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
